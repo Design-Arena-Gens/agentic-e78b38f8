@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-light text-slate-900 antialiased;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-xl border border-white/60 shadow-card;
+}
+
+.grid-auto {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
